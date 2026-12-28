@@ -36,3 +36,11 @@ La supervision Prometheus combinée au pipeline CI/CD (`quality`, `security`, `t
 ## Rôle D — L'Architecte du Cloud (`chaybentaleb`)
 
 <!-- À compléter par l'étudiant D (relevé du SHA v1.0.0 et retour arrière Terraform) -->
+ 
+## Section D — Retour arriere Terraform (chaybentaleb) 
+- SHA cible : v1.0.0 (65e68d5) dans infra/ (workspaces default/8080 et production/8081). 
+- Verification du plan avec l image v1.0.0 / SHA (sans valeur yes). 
+ 
+## Section A — Coordination et relance (chaybentaleb) 
+- Relance du service via docker compose start app et verification retour de up a 1 + /health 200. 
+- Push sur docs/post-mortem et ouverture de la PR vers develop. 
